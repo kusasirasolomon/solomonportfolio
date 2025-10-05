@@ -1,0 +1,47 @@
+header,
+footer {
+    background: darkgray;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+}
+
+header h1 {
+    font-size: 1.4 rem;
+    font-weight: 600;
+
+}
+
+nav {
+    background: #000;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 12px 0;
+
+}
+
+.nav-list a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 8px 12px;
+}
+
+.nav-list a:hover {
+    text-decoration: underline;
+}
+.container {
+    display: flex;
+}
+.container div {
+    flex-grow: 1;
+}
+.container div:hover {
+    flex-grow:10;
+}
