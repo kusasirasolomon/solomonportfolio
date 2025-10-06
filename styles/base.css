@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-header, footer {
+header {
     background: darkgray;
     color: white;
     text-align: center;
@@ -69,6 +69,11 @@ aside{
 
 footer{
     margin: 0;
+
+     background: rgb(67, 2, 2);
+      color: white;
+     text-align: center;
+     padding: 20px;
 }
 img{
     width: 250px;
@@ -150,4 +155,32 @@ img{
     main{
         grid-template-columns: 1fr;
     }
+}
+/* Floating Chat Button */
+#btn {
+    position: fixed;
+    /* stays fixed on screen */
+    bottom: 20px;
+    /* distance from bottom */
+    right: 20px;
+    /* distance from right */
+    padding: 0.8rem 1.5rem;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: background 0.3s, transform 0.2s;
+    text-decoration: none;
+    /* ensures link looks like button */
+    display: inline-block;
+    text-align: center;
+}
+
+#btn:hover {
+    background-color: #1e40af;
+    transform: scale(1.1);
 }
